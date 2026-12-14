@@ -52,6 +52,7 @@ const Projects = () => {
                 images={project.images}
                 tags={project.tags}
                 sourcecode={project.sourceCode}
+                liveDemo={project.liveDemo}
               />
             )
           )
