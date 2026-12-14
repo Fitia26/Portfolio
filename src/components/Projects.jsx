@@ -6,6 +6,16 @@ const Projects = () => {
   const ref = useScrollAnimation()
   const projects = [
     {
+      title: "AI resume analyzer",
+      description: "Fullstack AI application (FastAPI + React) that extracts text from PDF/DOCX resumes, analyzes them with Gemini, and returns a score, skill detection, structured feedback, and job match percentage.",
+      images: [
+        "/Projects/resume_analyzer_upload.png",
+        "/Projects/resume_analyzer_result.png"
+      ],
+      tags: ["Python", "FastAPI", "HTML5", "CSS3", "JavaScript", "React"],
+      sourceCode: "https://github.com/Fitia26/Resume_analyzer"
+    },
+    {
       title: "DevTool Kit 1",
       description: "A RESTful API built with Flask — no frontend, pure backend. Provides a collection of developer utilities accessible via clean HTTP endpoints.",
       images: [
@@ -24,15 +34,6 @@ const Projects = () => {
       ],
       tags: ["Python", "Flask", "HTML5", "CSS3", "JavaScript", "Chart.js"],
       sourceCode: "https://github.com/Fitia26/habit-analyzer"
-    },
-    {
-      title: "AI resume analyzer",
-      description: "Fullstack AI application (FastAPI + React) that extracts text from PDF/DOCX resumes, analyzes them with GPT-4o-mini, and returns a score, skill detection, structured feedback, and job match percentage.",
-      images: [
-        
-      ],
-      tags: ["Python", "FastAPI", "HTML5", "CSS3", "JavaScript", "React"],
-      sourceCode: "https://github.com/Fitia26/Resume_analyzer"
     }
     
   ]
