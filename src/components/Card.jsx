@@ -2,7 +2,7 @@ import React from 'react'
 import { useState } from 'react'
 import { FaGithub } from 'react-icons/fa'
 
-const Card = ({title, description, images, tags, sourcecode}) => {
+const Card = ({title, description, images, tags, sourcecode, liveDemo}) => {
   const [currentImage, setCurrentImage] = useState(0)
 
   const prev = () => setCurrentImage((i) => i === 0 ? images.length - 1 : i - 1)
