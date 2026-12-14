@@ -28,6 +28,16 @@ const Card = ({title, description, images, tags, sourcecode}) => {
         <a href={sourcecode} target="_blank" className='flex items-center gap-2 text-text-muted hover:text-white'>
           <FaGithub /> source code
         </a>
+        {liveDemo && (
+          <a
+            href={liveDemo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:text-white"
+          >
+            Live demo
+          </a>
+        )}
       </div>
     </div>
   )

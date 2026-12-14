@@ -13,7 +13,8 @@ const Projects = () => {
         "/Projects/resume_analyzer_result.png"
       ],
       tags: ["Python", "FastAPI", "HTML5", "CSS3", "JavaScript", "React"],
-      sourceCode: "https://github.com/Fitia26/Resume_analyzer"
+      sourceCode: "https://github.com/Fitia26/Resume_analyzer",
+      liveDemo: "https://resume-analyzer-seven-neon.vercel.app"
     },
     {
       title: "DevTool Kit 1",
